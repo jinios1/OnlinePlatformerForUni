@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 989a7cc3876022841b1973799cbed191, type: 3}
+  m_Name: Ability list for box
+  m_EditorClassIdentifier: 
+  <abilities>k__BackingField:
+  - {fileID: 11400000, guid: 3bb27e5e592faef4b883cfbd976ef0ef, type: 2}
+  - {fileID: 11400000, guid: 67c3187caa418364da42353e856355a7, type: 2}
+  - {fileID: 11400000, guid: e487c36f09e3a45428ea9f120051612d, type: 2}
+  - {fileID: 11400000, guid: 78c7090738cdea4448df220e0fa5b0df, type: 2}
+  - {fileID: 11400000, guid: 35b41ad32eda97943ad7874f344aac96, type: 2}
+  - {fileID: 11400000, guid: 7e7ed4539f42bda4899c4075a9b3f71d, type: 2}
+  - {fileID: 11400000, guid: 70738e04b8b3e7c4184e8de1fc69dffe, type: 2}
+  - {fileID: 11400000, guid: 6e793b2c6b23abc4b8f452205c8eaa78, type: 2}
+  - {fileID: 11400000, guid: 6301a425a94cc8442a4b8c84123298cb, type: 2}
+  - {fileID: 11400000, guid: b7eb235617576104fb629f2efb4fc6ca, type: 2}

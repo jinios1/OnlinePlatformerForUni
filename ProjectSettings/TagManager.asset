@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - AbilitySlotGUI
+  - PauseMenu
+  - Center
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - player
+  - Water
+  - UI
+  - capture
+  - Projectile
+  - ability
+  - damageBlock
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: no light
+    uniqueID: 4055051767
+    locked: 0
+  - name: BackGround
+    uniqueID: 418328041
+    locked: 0
+  - name: Level
+    uniqueID: 2441902341
+    locked: 0
+  - name: Player
+    uniqueID: 1534762651
+    locked: 0
+  m_RenderingLayers:
+  - Default
+  - Background
+  - Level
+  - Player
+  - UI

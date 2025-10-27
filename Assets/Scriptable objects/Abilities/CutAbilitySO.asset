@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cfbbe2cd317a95b4c85dd61a178df4f4, type: 3}
+  m_Name: CutAbilitySO
+  m_EditorClassIdentifier: 
+  <iconNormalAbility>k__BackingField: {fileID: 7885416932710967189, guid: 6fd5cd5fb4b3ca3448fce548f018600d, type: 3}
+  <iconSpecialAbility>k__BackingField: {fileID: 0}
+  <IconMenu>k__BackingField: {fileID: 7885416932710967189, guid: 6fd5cd5fb4b3ca3448fce548f018600d, type: 3}
+  <rarity>k__BackingField: 0.5
+  <CoolDown>k__BackingField: 0.65
+  <UsesToUltimate>k__BackingField: 10
+  _CutPrefab: {fileID: 1336658264930970081, guid: b3be71417dceb73488ca8de2e1903e16, type: 3}
+  _ultimatePrefab: {fileID: 4728374064101604905, guid: cc65d56ca354f4e44a9b5d232a2bf706, type: 3}
+  _UltimateCutPrefab: {fileID: 4208980597263131899, guid: 60e1ac934f49ba84aa7857877aa40005, type: 3}
+  <ultimateLightColor>k__BackingField: {r: 0.7433963, g: 0.15008187, b: 0.15008187, a: 1}
+  <UltimateTime>k__BackingField: 8.5
+  <TimeBetweenUltimateCuts>k__BackingField: 0.1
+  <ultimateAttackTransition>k__BackingField: 1

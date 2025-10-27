@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 32d4480c7162556498ef20515fdc19f5, type: 3}
+  m_Name: Boomerang
+  m_EditorClassIdentifier: 
+  <iconNormalAbility>k__BackingField: {fileID: 21300000, guid: 3ae417206edd6754293ffea0979b18ab, type: 3}
+  <iconSpecialAbility>k__BackingField: {fileID: 0}
+  <IconMenu>k__BackingField: {fileID: 0}
+  <rarity>k__BackingField: 0.65
+  <CoolDown>k__BackingField: 2
+  <UsesToUltimate>k__BackingField: 5
+  _normalProjectile: {fileID: 2694601442563252219, guid: 8d81de30169b5b04ca487be2a96047e3, type: 3}
+  _ultimateProjectile: {fileID: 2694601442563252219, guid: 045539a5048f5e54c8f6e84e23c43743, type: 3}
+  _spawnNormalAtCursor: 0
+  _SpawnUltimateAtCursor: 0

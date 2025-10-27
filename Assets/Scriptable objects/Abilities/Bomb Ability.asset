@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 32d4480c7162556498ef20515fdc19f5, type: 3}
+  m_Name: Bomb Ability
+  m_EditorClassIdentifier: 
+  <iconNormalAbility>k__BackingField: {fileID: 21300000, guid: 42d67abfce67d5a47a4fa4bb201b22c4, type: 3}
+  <iconSpecialAbility>k__BackingField: {fileID: 0}
+  <IconMenu>k__BackingField: {fileID: 0}
+  <rarity>k__BackingField: 0.65
+  <CoolDown>k__BackingField: 2
+  <UsesToUltimate>k__BackingField: 5
+  _normalProjectile: {fileID: 3074382863862825426, guid: 910f7ddf63bdbf446a252ac96162c7f4, type: 3}
+  _ultimateProjectile: {fileID: 4817908206440534054, guid: de312ae3f22ef3a4d8d331c4bd33c1ab, type: 3}
+  _spawnNormalAtCursor: 0
+  _SpawnUltimateAtCursor: 0

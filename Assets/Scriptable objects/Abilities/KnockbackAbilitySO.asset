@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 87dbf67fc38a6a14095ea66746392e94, type: 3}
+  m_Name: KnockbackAbilitySO
+  m_EditorClassIdentifier: 
+  <iconNormalAbility>k__BackingField: {fileID: 21300000, guid: 131b8ab81555abd43afbaad761521f16, type: 3}
+  <iconSpecialAbility>k__BackingField: {fileID: 0}
+  <IconMenu>k__BackingField: {fileID: 0}
+  <rarity>k__BackingField: 0
+  <CoolDown>k__BackingField: 0.2
+  <UsesToUltimate>k__BackingField: 0
+  <HasUltimate>k__BackingField: 0
+  damage: 5
+  knockbackForce: 13
+  abilityRange: 3
+  _animationName: punch
+  _punchOffset: {x: 1, y: 0, z: 0}
+  _playerLayers:
+    serializedVersion: 2
+    m_Bits: 8
+  _effectPrefab: {fileID: 5381483031268710919, guid: c20c77e19150ff14f88b8fda69f755e9, type: 3}

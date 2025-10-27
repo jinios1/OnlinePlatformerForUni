@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b9218dd0fe5adfc4bb66acc9eeaade80, type: 3}
+  m_Name: Energy ability
+  m_EditorClassIdentifier: 
+  <iconNormalAbility>k__BackingField: {fileID: 8101814991177344531, guid: 56914c10e1b8e7e4580918ede5748d07, type: 3}
+  <iconSpecialAbility>k__BackingField: {fileID: 0}
+  <IconMenu>k__BackingField: {fileID: 0}
+  <rarity>k__BackingField: 0.6
+  <CoolDown>k__BackingField: 1
+  <UsesToUltimate>k__BackingField: 5
+  _normalPrefab: {fileID: 7186528384099302383, guid: 87c915d761811d1478c95b94b8aec9a2, type: 3}
+  _beamUltimate: {fileID: 8379877578949182210, guid: ed97f781a48ffec4587d20194efc6075, type: 3}
+  _knockbackForce: 200

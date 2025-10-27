@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5a6f063d22b5da749ba62a153a8fc05b, type: 3}
+  m_Name: State stats
+  m_EditorClassIdentifier: 
+  <walkSpeed>k__BackingField: 10
+  <accelerationLerp>k__BackingField: 0.1
+  <jumpForce>k__BackingField: 12
+  <jumpHold>k__BackingField: 15
+  <timeInJump>k__BackingField: 1
+  <airSpeed>k__BackingField: 10
+  <DropDelay>k__BackingField: 0.1
+  <normalGravity>k__BackingField: 3
+  <downGravity>k__BackingField: 9
+  <Mass>k__BackingField: 1
+  <Drag>k__BackingField: 0
+  <collisionForGroundBoxSize>k__BackingField: {x: 0.81, y: 1.12}
+  <collisionForGroundCheckOffset>k__BackingField: {x: -0.1, y: -1.4}
+  <collisionForGroundCheckLayers>k__BackingField:
+    serializedVersion: 2
+    m_Bits: 257
+  <triggerCheckLayers>k__BackingField:
+    serializedVersion: 2
+    m_Bits: 0
